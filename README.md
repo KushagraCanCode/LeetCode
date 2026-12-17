@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/KushagraCanCode/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/KushagraCanCode/LeetCode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/KushagraCanCode/LeetCode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -21,4 +22,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/KushagraCanCode/LeetCode/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Enumeration
+|  |
+| ------- |
+| [3872-longest-arithmetic-sequence-after-changing-at-most-one-element](https://github.com/KushagraCanCode/LeetCode/tree/master/3872-longest-arithmetic-sequence-after-changing-at-most-one-element) |
 <!---LeetCode Topics End-->
