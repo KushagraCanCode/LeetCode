@@ -89,4 +89,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3894-traffic-signal-color](https://github.com/KushagraCanCode/LeetCode/tree/master/3894-traffic-signal-color) |
+## Binary Search
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/KushagraCanCode/LeetCode/tree/master/0278-first-bad-version) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/KushagraCanCode/LeetCode/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
